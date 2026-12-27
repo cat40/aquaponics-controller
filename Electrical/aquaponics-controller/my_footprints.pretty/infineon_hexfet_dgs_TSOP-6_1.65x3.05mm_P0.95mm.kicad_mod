@@ -1,0 +1,239 @@
+(footprint "infineon_hexfet_dgs_TSOP-6_1.65x3.05mm_P0.95mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TSOP-6 package (comparable to TSOT-23), https://www.vishay.com/docs/71200/71200.pdf")
+	(tags "Jedec MO-193C TSOP-6L")
+	(property "Reference" "REF**"
+		(at 0 -2.45 0)
+		(layer "F.SilkS")
+		(uuid "65d6f175-3dff-4a13-87db-a85ba688de04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "infineon_hexfet_dgs_TSOP-6_1.65x3.05mm_P0.95mm"
+		(at 0 2.5 0)
+		(layer "F.Fab")
+		(uuid "b2381734-18b2-4d5c-b289-d1fee6e8e691")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "275a6e6d-7e33-4445-aae0-af7dc2f74b37")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f585dfe-6b73-4e6f-8cda-a11eba0a7d38")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.8 -1.6)
+		(end 0.8 -1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e21f138a-c8b5-4371-ad61-5dfb2371d201")
+	)
+	(fp_line
+		(start -0.8 1.6)
+		(end 0.8 1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2716fdbb-23a4-40f4-80b7-17f62f5d086f")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25 -1.45) (xy -1.49 -1.78) (xy -1.01 -1.78) (xy -1.25 -1.45)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "11e5b9dc-7f4d-40aa-8ae4-c0916f794e82")
+	)
+	(fp_line
+		(start -1.76 -1.78)
+		(end -1.76 1.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "94bc63f7-c683-4465-9b4b-c9767f5fbfd1")
+	)
+	(fp_line
+		(start -1.76 -1.78)
+		(end 1.76 -1.78)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "10caa565-6cf4-4efe-a152-bcdeb1062c3b")
+	)
+	(fp_line
+		(start 1.76 1.77)
+		(end -1.76 1.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3f821320-0735-4ced-897b-79f0f64d94dd")
+	)
+	(fp_line
+		(start 1.76 1.77)
+		(end 1.76 -1.78)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3599b2bc-857e-4c40-973d-ab5e67c7d443")
+	)
+	(fp_line
+		(start -0.825 -1.1)
+		(end -0.825 1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "42b2a6e4-6abf-470a-8193-62d1fa66bdd3")
+	)
+	(fp_line
+		(start -0.825 -1.1)
+		(end -0.425 -1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c2afd65e-9279-4861-a2bf-729a59075cbf")
+	)
+	(fp_line
+		(start 0.825 -1.525)
+		(end -0.425 -1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c8aec80f-8a56-4966-88d3-f6e35b1b0338")
+	)
+	(fp_line
+		(start 0.825 -1.525)
+		(end 0.825 1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b7e2e269-0004-4cf8-b34e-ee4fb3be299f")
+	)
+	(fp_line
+		(start 0.825 1.525)
+		(end -0.825 1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e40b3aa-b04f-4388-addb-acf141fe07de")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "b692a9cc-fe4b-4205-b638-f0c0f74fa969")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.16 -0.95)
+		(size 0.7 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e5b381a6-bc18-4761-8df9-8ae10d18322a")
+	)
+	(pad "1" smd rect
+		(at -1.16 0)
+		(size 0.7 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ad4e0797-396d-45a4-bdcb-71982e5fe119")
+	)
+	(pad "1" smd rect
+		(at 1.16 -0.95)
+		(size 0.7 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "720ee8dd-9076-41e3-bd85-ecca07dd0f71")
+	)
+	(pad "1" smd rect
+		(at 1.16 0)
+		(size 0.7 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b044fb57-4616-4e6b-babe-6b44a5727894")
+	)
+	(pad "2" smd rect
+		(at -1.16 0.95)
+		(size 0.7 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b105a37c-2829-4450-a0e1-dab3a28ffa2b")
+	)
+	(pad "3" smd rect
+		(at 1.16 0.95)
+		(size 0.7 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e68e5f8b-3557-49d5-aeb7-bc149b9b30a7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSOP-6_1.65x3.05mm_P0.95mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
