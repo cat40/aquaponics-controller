@@ -2142,16 +2142,6 @@
 		)
 		(uuid "01d9147b-567b-47e8-8cee-9d04a90c084f")
 	)
-	(label "~{INDICATOR_B}"
-		(at 102.87 186.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "04f63f7d-fbeb-4e00-8f1d-3412e1387b56")
-	)
 	(label "VIBRATION"
 		(at 129.54 104.14 180)
 		(effects
@@ -2273,16 +2263,6 @@
 		)
 		(uuid "53983cb0-10b8-4182-8a98-0f1d7f4039c1")
 	)
-	(label "~{INDICATOR_A}"
-		(at 102.87 184.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "53d92de9-6a18-4018-8b58-3946cd4d6c48")
-	)
 	(label "~{INDICATOR_B}"
 		(at 198.12 130.81 0)
 		(effects
@@ -2334,26 +2314,6 @@
 		(uuid "985d792b-cb0a-42f1-90f1-e4a0d7156ada")
 	)
 	(label "NEOPIXEL_SIGNAL"
-		(at 102.87 193.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9c6cb939-3189-4005-be39-b91e30d47020")
-	)
-	(label "LEDC"
-		(at 102.87 179.324 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9ccb1ea3-03b0-43ab-abb5-eba47fd48f00")
-	)
-	(label "NEOPIXEL_SIGNAL"
 		(at 198.12 137.16 0)
 		(effects
 			(font
@@ -2362,17 +2322,6 @@
 			(justify left bottom)
 		)
 		(uuid "a93be58d-3c92-42cc-b3d6-0d11c23ed109")
-	)
-	(label "LEDB"
-		(at 102.87 176.784 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify right bottom)
-		)
-		(uuid "ab70aa4a-e265-4843-b77f-0518b34cefa8")
 	)
 	(label "POWER_SDA"
 		(at 25.4 171.45 180)
@@ -2426,16 +2375,6 @@
 		)
 		(uuid "bfde3882-620d-4460-88ac-bfb063f22550")
 	)
-	(label "~{INDICATOR_C}"
-		(at 102.87 189.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c861eee4-1599-4067-95b0-0e479ed8c5b9")
-	)
 	(label "~{RTC_INT}"
 		(at 254 41.91 0)
 		(effects
@@ -2445,16 +2384,6 @@
 			(justify left bottom)
 		)
 		(uuid "cab0b916-0d16-4969-accf-5e10ce087f17")
-	)
-	(label "~{NEOPIXEL_PRESENT}"
-		(at 156.21 174.244 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d08d9815-a0ba-4112-a3a6-fbe9dcb69473")
 	)
 	(label "~{OVERRIDE}"
 		(at 129.54 120.65 180)
@@ -2485,27 +2414,6 @@
 			(justify left bottom)
 		)
 		(uuid "de99460d-4b73-47b4-b237-3dddc23d8a40")
-	)
-	(label "BRIGHTNESS_POT"
-		(at 156.21 176.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e0755f2e-6572-4c4f-898d-5127688a1e2b")
-	)
-	(label "LEDA"
-		(at 102.87 174.244 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify right bottom)
-		)
-		(uuid "e20ae815-7065-42e9-b20c-17086a9379bd")
 	)
 	(label "~{BUTTON_USER}"
 		(at 17.78 71.12 0)
@@ -2604,6 +2512,50 @@
 		)
 		(property "DK #" ""
 			(at 33.02 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 33.02 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 33.02 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 33.02 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 33.02 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2728,6 +2680,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 172.72 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 172.72 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 172.72 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 172.72 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "22ca83e0-388b-4dca-9026-d32459178f72")
 		)
@@ -2798,6 +2794,50 @@
 			)
 		)
 		(property "Description" "Realtime Clock/Calendar I2C Interface, SOIC-8"
+			(at 241.3 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 241.3 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 241.3 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 241.3 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 241.3 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2996,6 +3036,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 193.04 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 193.04 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 193.04 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 193.04 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7aa9de9a-02e7-4029-952a-4c024186d034")
 		)
@@ -3164,6 +3248,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 46.99 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 46.99 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 46.99 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 46.99 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b71a4790-9736-4cb5-a5a1-5b0f8a3a6cd1")
 		)
@@ -3266,6 +3394,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 257.81 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 257.81 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 257.81 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 257.81 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1511d091-1586-44b2-9371-d0a0598d7057")
 		)
@@ -3346,6 +3518,50 @@
 			)
 		)
 		(property "LCSC Part #" "C25804"
+			(at 115.57 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 115.57 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 115.57 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 115.57 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 115.57 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -3691,6 +3907,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 181.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 181.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 181.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 181.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8c35072c-ad97-465b-9cc9-1fcdd0145938")
 		)
@@ -3794,6 +4054,50 @@
 			)
 		)
 		(property "DK #" ""
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 49.53 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3983,6 +4287,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 33.02 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 33.02 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 33.02 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 33.02 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5ba11c54-c3f5-46b0-a8e4-0bbcad6a427d")
 		)
@@ -4053,6 +4401,50 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 29.21 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4465,6 +4857,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 120.65 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 120.65 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 120.65 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 120.65 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5b7548f5-e157-4f21-a0d9-004ef7df97a3")
 		)
@@ -4568,6 +5004,50 @@
 			)
 		)
 		(property "DK #" ""
+			(at 49.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 49.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 49.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 49.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4817,6 +5297,50 @@
 		)
 		(property "LCSC Part #" "C32346"
 			(at 223.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 223.52 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 223.52 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 223.52 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 223.52 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5078,8 +5602,8 @@
 		)
 	)
 	(sheet
-		(at 102.87 171.45)
-		(size 53.34 24.13)
+		(at 114.3 167.64)
+		(size 46.99 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5093,8 +5617,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b56ee7fc-f2f4-48f6-9315-e96e86a10d83")
-		(property "Sheetname" "LED Drivers"
-			(at 102.87 170.7384 0)
+		(property "Sheetname" "Relay Drivers"
+			(at 114.3 166.9284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5105,7 +5629,7 @@
 			)
 		)
 		(property "Sheetfile" "drivers.kicad_sch"
-			(at 102.87 196.1646 0)
+			(at 114.3 186.0046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5115,9 +5639,9 @@
 				(justify left top)
 			)
 		)
-		(pin "LEDA" input
-			(at 102.87 174.244 180)
-			(uuid "eec634c4-116d-44db-aa2f-2d64e7d46ab4")
+		(pin "~{RELAY0_IN}" input
+			(at 114.3 170.18 180)
+			(uuid "3d1537cd-6b7c-453a-8302-d9af56b94707")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5125,9 +5649,9 @@
 				(justify left)
 			)
 		)
-		(pin "LEDB" input
-			(at 102.87 176.784 180)
-			(uuid "81068e15-3136-4feb-948f-fe84f32167de")
+		(pin "~{RELAY1_IN}" input
+			(at 114.3 172.72 180)
+			(uuid "d0742fdc-9add-4457-86f6-06ef08e2365a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5135,9 +5659,9 @@
 				(justify left)
 			)
 		)
-		(pin "LEDC" input
-			(at 102.87 179.324 180)
-			(uuid "6c7175da-3db1-4256-a183-96fdacf3aef9")
+		(pin "~{RELAY2_IN}" input
+			(at 114.3 175.26 180)
+			(uuid "b1151e0b-15c2-4db9-8194-029592716917")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5145,9 +5669,9 @@
 				(justify left)
 			)
 		)
-		(pin "NEOPIXEL_SIGNAL" input
-			(at 102.87 193.04 180)
-			(uuid "d4c98078-1695-411d-8a69-cc7c0ceaa8a7")
+		(pin "~{RELAY3_IN}" input
+			(at 114.3 177.8 180)
+			(uuid "db20257c-5d3e-48f3-abf9-d7c9ef6a0057")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5155,9 +5679,75 @@
 				(justify left)
 			)
 		)
-		(pin "~{NEOPIXEL_PRESENT}" output
-			(at 156.21 174.244 0)
-			(uuid "55d1deed-eb98-42ce-8ed7-9d966a8e6f52")
+		(pin "~{RELAY4_IN}" input
+			(at 114.3 180.34 180)
+			(uuid "1428ac2b-d31f-47ec-974c-aaa5cd0c24ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RELAY5_IN}" input
+			(at 114.3 182.88 180)
+			(uuid "ebe67e70-19c0-48e2-8f44-75691ae3a775")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "aquaponics-controller"
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 88.9)
+		(size 33.02 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c40ae734-0300-4c0d-961c-af60152758b8")
+		(property "Sheetname" "Inputs"
+			(at 223.52 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "inputs.kicad_sch"
+			(at 223.52 137.7446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FLOAT_0" output
+			(at 256.54 91.44 0)
+			(uuid "026da167-bdbc-48af-9f53-bd705651ff3f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5165,39 +5755,149 @@
 				(justify right)
 			)
 		)
-		(pin "~{INDICATOR_A}" input
-			(at 102.87 184.15 180)
-			(uuid "0ec7ebdf-6df0-49f7-be14-e19cff20526a")
+		(pin "FLOAT_1" output
+			(at 256.54 93.98 0)
+			(uuid "8f7d7e98-5eac-4442-9289-ce117c70d4db")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(pin "~{INDICATOR_B}" input
-			(at 102.87 186.69 180)
-			(uuid "76471f6a-c9d4-4ad5-9601-aa824c97195f")
+		(pin "FLOAT_10" output
+			(at 256.54 116.84 0)
+			(uuid "49f35fce-a823-4881-a321-9931ee7117ae")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(pin "~{INDICATOR_C}" input
-			(at 102.87 189.23 180)
-			(uuid "2a349de3-246d-423a-a0d2-3b368cc410be")
+		(pin "FLOAT_11" output
+			(at 256.54 119.38 0)
+			(uuid "43f2ac49-68f4-4d3c-8244-8062ea0ddede")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(pin "BRIGHTNESS_POT" output
-			(at 156.21 176.53 0)
-			(uuid "66c76eda-59a6-457b-80d9-abaf26729383")
+		(pin "FLOAT_2" output
+			(at 256.54 96.52 0)
+			(uuid "5728915f-24cc-4884-bf02-723d56ede105")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLOAT_3" output
+			(at 256.54 99.06 0)
+			(uuid "9b1793e7-1bd4-4bfe-9c2c-dec739bfb063")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLOAT_4" output
+			(at 256.54 101.6 0)
+			(uuid "624c2bee-6622-4b89-92b4-5674c9e4f277")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLOAT_5" output
+			(at 256.54 104.14 0)
+			(uuid "13f15f65-2fd3-4b4d-a867-d0afa9bdf8e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLOAT_6" output
+			(at 256.54 106.68 0)
+			(uuid "f74363a7-95ec-4101-a508-4381adfd3cdd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLOAT_7" output
+			(at 256.54 109.22 0)
+			(uuid "427aebd2-c204-4f72-9e70-5b094ce11488")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLOAT_8" output
+			(at 256.54 111.76 0)
+			(uuid "95a98d1a-c146-4c37-ad11-ddac5d00b5f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLOAT_9" output
+			(at 256.54 114.3 0)
+			(uuid "9fb1bb05-77b6-4f2c-b937-2456c17e958a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "THERM_0" output
+			(at 256.54 124.46 0)
+			(uuid "d898b986-3c4a-49f1-9c0e-2cc98bb47bcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "THERM_1" output
+			(at 256.54 127 0)
+			(uuid "c01db846-ea80-4553-b342-219f839612cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "THERM_2" output
+			(at 256.54 129.54 0)
+			(uuid "f3c04817-5c51-4ef7-b342-67287efb196f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "THERM_3" output
+			(at 256.54 132.08 0)
+			(uuid "2e9bfe8d-3cc7-4266-a14d-1a7578ec132b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5208,7 +5908,7 @@
 		(instances
 			(project "aquaponics-controller"
 				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(page "2")
+					(page "14")
 				)
 			)
 		)

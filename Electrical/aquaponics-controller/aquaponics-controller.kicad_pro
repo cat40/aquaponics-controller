@@ -690,6 +690,30 @@
           "label": "Cost",
           "name": "Cost",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S5.1",
+          "name": "KLC_S5.1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S3.3",
+          "name": "KLC_S3.3",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -747,7 +771,7 @@
         "uuid": "a1545928-1195-40b9-b3c4-78f837012afb"
       }
     ],
-    "used_designators": "#PWR1-126,BT1,C1-59,D1-13,J3-13,JP1-9,L1-4,Q1-9,R1-56,RV1,SW1-4,SW52-53,TP1-2,U1-9,Y1-3",
+    "used_designators": "#PWR1-126,BT1,C1-59,D1-15,J1-26,JP1-9,L1-4,Q1-9,R1-66,RV1,SW1-9,SW52-53,TP1-2,U1-10,Y1-3",
     "variants": []
   },
   "sheets": [
@@ -757,7 +781,7 @@
     ],
     [
       "b56ee7fc-f2f4-48f6-9315-e96e86a10d83",
-      "LED Drivers"
+      "Relay Drivers"
     ],
     [
       "e4304986-588d-4a1c-852c-501504a6d52d",
@@ -770,6 +794,34 @@
     [
       "341442dd-ad7b-4a26-af79-eebbf5c6c73f",
       "Microcontroller Config"
+    ],
+    [
+      "a97062a0-82b0-4ea4-b91b-e220701c9e60",
+      "driver0"
+    ],
+    [
+      "18f95ccf-bde8-4c40-a001-dc14ec7da37e",
+      "driver1"
+    ],
+    [
+      "e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2",
+      "driver2"
+    ],
+    [
+      "186753f2-db0f-49d1-9829-eba2c23c5c90",
+      "driver3"
+    ],
+    [
+      "6df29d1a-ce5d-4846-ba9e-512467c243ff",
+      "driver4"
+    ],
+    [
+      "1837365e-dee5-457f-8671-8ab8ba53f3d8",
+      "driver5"
+    ],
+    [
+      "c40ae734-0300-4c0d-961c-af60152758b8",
+      "Inputs"
     ]
   ],
   "text_variables": {},
