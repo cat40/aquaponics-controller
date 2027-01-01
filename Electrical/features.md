@@ -1,9 +1,9 @@
 # Control board features
-- [ ] Screen
+- [X] Screen
 - [ ] Pushable knob
 - [X] At least 3 SSR controllers
-- [ ] At least 10 float switch inputs
-- [ ] RTC
+- [x] At least 10 float switch inputs
+- [x] RTC
 - [ ] Canbus
 - [ ] Differential i2c
-- [ ] Analog inputs
+- [x] Analog inputs

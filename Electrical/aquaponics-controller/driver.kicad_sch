@@ -1158,7 +1158,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0145771f-19a5-4571-aa84-eb6a6b2e558c")
-		(property "Reference" "R44"
+		(property "Reference" "R89"
 			(at 100.33 48.2601 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1269,35 +1269,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "70246c28-18f2-4fe0-9602-9a2214d7cc1c")
+			(uuid "edc501a8-e171-42e6-9674-91e406e82361")
 		)
 		(pin "2"
-			(uuid "7647aefe-f5bb-4c3c-9c60-d31d0de816f7")
+			(uuid "55d01745-2034-4cc6-9e97-1387a0a74533")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "R49")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "R92")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "R47")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "R89")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "R45")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "R95")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "R48")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "R104")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "R44")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "R98")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "R46")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -1315,7 +1315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05f89b8b-f605-4c74-a938-1dd8adc86f21")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0178"
 			(at 48.26 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -1370,32 +1370,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "0c796fcb-aee1-484c-89ab-adf33b0e8759")
+			(uuid "57cf0f98-9873-4da9-b9ae-fcd7c6681524")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "#PWR010")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "#PWR0182")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "#PWR06")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "#PWR0178")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "#PWR04")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "#PWR0186")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "#PWR08")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "#PWR0198")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "#PWR03")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "#PWR0190")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "#PWR05")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "#PWR0194")
 					(unit 1)
 				)
 			)
@@ -1414,7 +1414,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c38d47e-e6fe-4028-a86b-6e26fdaf4078")
-		(property "Reference" "D8"
+		(property "Reference" "D16"
 			(at 100.33 37.1474 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1525,35 +1525,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "d9448d95-f68b-4016-b7e9-68fa444a7064")
+			(uuid "775a0389-0eca-465c-9cf6-20a3134f1769")
 		)
 		(pin "2"
-			(uuid "87930f4c-9273-46b9-a988-142f483206a5")
+			(uuid "7f84fa9b-99e6-4928-961a-2534519405ac")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "D13")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "D17")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "D11")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "D16")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "D9")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "D18")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "D12")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "D21")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "D8")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "D19")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "D10")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -1570,7 +1570,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51958bc0-77bf-41be-8540-a675ad11e88f")
-		(property "Reference" "R12"
+		(property "Reference" "R87"
 			(at 36.068 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1679,35 +1679,35 @@
 			)
 		)
 		(pin "2"
-			(uuid "b8661b86-4914-4a65-9940-a986211e7fd7")
+			(uuid "feebc403-8832-4c10-aa2b-02d2cfdea52a")
 		)
 		(pin "1"
-			(uuid "9730c2da-c291-462a-80a2-4d3d73f9849e")
+			(uuid "7483c22e-73c9-4902-84f3-d4dd8326f3ea")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "R18")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "R90")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "R16")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "R87")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "R13")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "R93")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "R17")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "R102")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "R12")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "R96")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "R14")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -1725,7 +1725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "569f42ea-1762-40e1-9655-a1d2ff230b07")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0179"
 			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -1780,32 +1780,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "af35da12-c395-4113-bd00-59ee94ac3e81")
+			(uuid "bb9f5b03-65d4-47a7-96b7-c6d65b87e189")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "#PWR039")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "#PWR0183")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "#PWR036")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "#PWR0179")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "#PWR034")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "#PWR0187")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "#PWR037")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "#PWR0199")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "#PWR014")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "#PWR0191")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "#PWR035")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "#PWR0195")
 					(unit 1)
 				)
 			)
@@ -1823,7 +1823,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "699f2990-37ef-4352-88ee-a063fcae7ccb")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR0180"
 			(at 97.79 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1878,32 +1878,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "2a1adcde-8c5b-46ff-bbf9-bcbfdae07d02")
+			(uuid "5522c272-7395-4f94-bafb-00627aa16f3d")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "#PWR029")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "#PWR0184")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "#PWR019")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "#PWR0180")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "#PWR017")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "#PWR0188")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "#PWR020")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "#PWR0200")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "#PWR015")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "#PWR0192")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "#PWR018")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "#PWR0196")
 					(unit 1)
 				)
 			)
@@ -1921,7 +1921,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8485e8f8-9212-43ef-b145-e1d9ef8949f5")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR0177"
 			(at 38.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1976,32 +1976,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "754912dc-db2c-4429-9763-1c8595769c1c")
+			(uuid "04b623a6-6c3c-4104-8233-e592c836a7dc")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "#PWR028")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "#PWR0181")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "#PWR026")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "#PWR0177")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "#PWR022")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "#PWR0185")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "#PWR027")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "#PWR0197")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "#PWR021")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "#PWR0189")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "#PWR023")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "#PWR0193")
 					(unit 1)
 				)
 			)
@@ -2018,7 +2018,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4aaaa4c-f041-49c5-8a9e-bdb91a1cc7c2")
-		(property "Reference" "R28"
+		(property "Reference" "R88"
 			(at 55.372 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2127,35 +2127,35 @@
 			)
 		)
 		(pin "2"
-			(uuid "4f469c0e-0d59-44c0-a6c0-8fee67ce8816")
+			(uuid "31d2f6b4-8752-4097-a2d2-3f3cf04f469f")
 		)
 		(pin "1"
-			(uuid "adad3514-34b8-4116-8e6a-29dfdc250c77")
+			(uuid "fe1cc7d0-3028-4919-b7b5-0ed98e93dd43")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "R35")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "R91")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "R33")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "R88")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "R30")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "R94")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "R34")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "R103")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "R28")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "R97")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "R32")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -2173,7 +2173,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd4be316-6b69-4e17-9163-47c7088c28b2")
-		(property "Reference" "Q1"
+		(property "Reference" "Q7"
 			(at 52.07 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2306,38 +2306,38 @@
 			)
 		)
 		(pin "2"
-			(uuid "82163a60-993f-41bf-85c8-f219cf3ee827")
+			(uuid "7269505a-20b5-47ca-8d5e-5505f58ded9d")
 		)
 		(pin "1"
-			(uuid "931d90b8-e99d-411f-a16e-4e86ecd05b56")
+			(uuid "35e3b53d-8954-4555-813b-a6743b3c51d0")
 		)
 		(pin "3"
-			(uuid "b1acae0a-1990-4524-ac71-98b870804463")
+			(uuid "6e49a197-cb8a-4f94-b47e-64d47a438087")
 		)
 		(instances
 			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/1837365e-dee5-457f-8671-8ab8ba53f3d8"
-					(reference "Q6")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/24dad09c-e5d3-4cf0-af91-d5388361586e"
+					(reference "Q8")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/186753f2-db0f-49d1-9829-eba2c23c5c90"
-					(reference "Q4")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/76d16e98-16ae-43b9-8bbe-682024226a34"
+					(reference "Q7")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/18f95ccf-bde8-4c40-a001-dc14ec7da37e"
-					(reference "Q2")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/8cbcfa2a-baf9-4f7f-9220-6b1012373515"
+					(reference "Q9")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/6df29d1a-ce5d-4846-ba9e-512467c243ff"
-					(reference "Q5")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/b51e99cd-07ea-4c1e-b8e9-134054be00ed"
+					(reference "Q12")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/a97062a0-82b0-4ea4-b91b-e220701c9e60"
-					(reference "Q1")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/e39e4678-fcaf-4288-9cbc-49e12502692f"
+					(reference "Q10")
 					(unit 1)
 				)
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb/b56ee7fc-f2f4-48f6-9315-e96e86a10d83/e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2"
-					(reference "Q3")
+				(path "/a1545928-1195-40b9-b3c4-78f837012afb/673ea6c6-4978-429a-a50f-e7580785f27f/f3884f12-a9db-40e9-94f2-c513d14e8694"
+					(reference "Q11")
 					(unit 1)
 				)
 			)

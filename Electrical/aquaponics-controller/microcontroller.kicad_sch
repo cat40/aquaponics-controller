@@ -3351,10 +3351,12 @@
 	)
 	(text "Decoupling caps for RP2354 DVDD"
 		(exclude_from_sim no)
-		(at 170.688 42.418 0)
+		(at 172.212 47.498 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 		)
 		(uuid "5b8ba68d-24b5-4efb-b85f-3cd2f8f66361")
@@ -3381,11 +3383,12 @@
 	)
 	(text "Decoupling caps for RP2354"
 		(exclude_from_sim no)
-		(at 117.856 38.608 0)
+		(at 34.29 45.466 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.1588)
+				(thickness 0.254)
+				(bold yes)
 			)
 		)
 		(uuid "7338a097-4fe1-4232-a20e-1800173d8709")
@@ -4906,6 +4909,17 @@
 		)
 		(uuid "d84d7acb-914e-45f5-94dc-67f4b16d70cd")
 	)
+	(hierarchical_label "CAN_TX"
+		(shape output)
+		(at 158.75 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10aaf3cf-7785-4120-ae95-3fe2ff758ad6")
+	)
 	(hierarchical_label "SDA"
 		(shape bidirectional)
 		(at 158.75 77.47 0)
@@ -4919,7 +4933,7 @@
 	)
 	(hierarchical_label "~{FLOAT_5}"
 		(shape input)
-		(at 158.75 128.27 0)
+		(at 158.75 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4930,7 +4944,7 @@
 	)
 	(hierarchical_label "LCD_D2"
 		(shape output)
-		(at 158.75 151.13 0)
+		(at 158.75 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4941,7 +4955,7 @@
 	)
 	(hierarchical_label "~{FLOAT_1}"
 		(shape input)
-		(at 158.75 118.11 0)
+		(at 158.75 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4952,7 +4966,7 @@
 	)
 	(hierarchical_label "~{FLOAT_8}"
 		(shape input)
-		(at 158.75 135.89 0)
+		(at 158.75 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4963,7 +4977,7 @@
 	)
 	(hierarchical_label "LCD_D3"
 		(shape output)
-		(at 158.75 153.67 0)
+		(at 158.75 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5028,9 +5042,20 @@
 		)
 		(uuid "51614914-8caa-4c7c-8efd-6f55c349d06b")
 	)
+	(hierarchical_label "~{OVERRIDE_ACTIVE}"
+		(shape input)
+		(at 158.75 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52543114-3b29-4b9c-bc54-bb06970ffe4b")
+	)
 	(hierarchical_label "~{FLOAT_2}"
 		(shape input)
-		(at 158.75 120.65 0)
+		(at 158.75 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5041,7 +5066,7 @@
 	)
 	(hierarchical_label "~{FLOAT_10}"
 		(shape input)
-		(at 158.75 140.97 0)
+		(at 158.75 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5087,7 +5112,7 @@
 	)
 	(hierarchical_label "~{FLOAT_6}"
 		(shape input)
-		(at 158.75 130.81 0)
+		(at 158.75 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5109,7 +5134,7 @@
 	)
 	(hierarchical_label "~{FLOAT_7}"
 		(shape input)
-		(at 158.75 133.35 0)
+		(at 158.75 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5120,7 +5145,7 @@
 	)
 	(hierarchical_label "~{FLOAT_9}"
 		(shape input)
-		(at 158.75 138.43 0)
+		(at 158.75 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5131,7 +5156,7 @@
 	)
 	(hierarchical_label "~{FLOAT_4}"
 		(shape input)
-		(at 158.75 125.73 0)
+		(at 158.75 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5142,7 +5167,7 @@
 	)
 	(hierarchical_label "LCD_D1"
 		(shape output)
-		(at 158.75 148.59 0)
+		(at 158.75 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5153,7 +5178,7 @@
 	)
 	(hierarchical_label "~{LCD_EN}"
 		(shape output)
-		(at 158.75 158.75 0)
+		(at 158.75 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5175,7 +5200,7 @@
 	)
 	(hierarchical_label "~{FLOAT_3}"
 		(shape input)
-		(at 158.75 123.19 0)
+		(at 158.75 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5198,7 +5223,7 @@
 	)
 	(hierarchical_label "LCD_D0"
 		(shape output)
-		(at 158.75 146.05 0)
+		(at 158.75 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5209,7 +5234,7 @@
 	)
 	(hierarchical_label "LCD_RS"
 		(shape output)
-		(at 158.75 156.21 0)
+		(at 158.75 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5220,7 +5245,7 @@
 	)
 	(hierarchical_label "~{FLOAT_11}"
 		(shape input)
-		(at 158.75 143.51 0)
+		(at 158.75 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5240,6 +5265,17 @@
 		)
 		(uuid "db9547d9-0349-4f6b-9e66-af57e5c103e8")
 	)
+	(hierarchical_label "CAN_RX"
+		(shape input)
+		(at 158.75 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e0ba2c31-c63c-4628-bf47-ae07248d056f")
+	)
 	(hierarchical_label "EXT_SCL"
 		(shape bidirectional)
 		(at 158.75 85.09 0)
@@ -5253,7 +5289,7 @@
 	)
 	(hierarchical_label "~{FLOAT_0}"
 		(shape input)
-		(at 158.75 115.57 0)
+		(at 158.75 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)

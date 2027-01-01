@@ -771,17 +771,13 @@
         "uuid": "a1545928-1195-40b9-b3c4-78f837012afb"
       }
     ],
-    "used_designators": "#PWR1-136,BT1,C1-59,D1-15,J1-26,JP1-9,L1-4,Q1-9,R1-71,RV1-2,SW1-9,SW52-53,TP1-2,U1-13,Y1-3",
+    "used_designators": "#PWR1-200,BT1,C1-59,D1-21,J1-32,JP1-9,L1-4,Q1-12,R1-104,RV1-4,SW1-16,SW52-53,TP1-2,U1-20,Y1-3",
     "variants": []
   },
   "sheets": [
     [
       "a1545928-1195-40b9-b3c4-78f837012afb",
       "aquaponics-controller"
-    ],
-    [
-      "b56ee7fc-f2f4-48f6-9315-e96e86a10d83",
-      "Relay Drivers"
     ],
     [
       "e4304986-588d-4a1c-852c-501504a6d52d",
@@ -792,32 +788,40 @@
       "Microcontroller"
     ],
     [
-      "a97062a0-82b0-4ea4-b91b-e220701c9e60",
-      "driver0"
+      "673ea6c6-4978-429a-a50f-e7580785f27f",
+      "Outputs"
     ],
     [
-      "18f95ccf-bde8-4c40-a001-dc14ec7da37e",
-      "driver1"
-    ],
-    [
-      "e3fa0d2d-4472-49b0-ac0d-0677c2d69ba2",
-      "driver2"
-    ],
-    [
-      "186753f2-db0f-49d1-9829-eba2c23c5c90",
-      "driver3"
-    ],
-    [
-      "6df29d1a-ce5d-4846-ba9e-512467c243ff",
-      "driver4"
-    ],
-    [
-      "1837365e-dee5-457f-8671-8ab8ba53f3d8",
-      "driver5"
+      "5c60862b-8eaa-438b-904f-7462d8eef424",
+      "Relay Drive Logic"
     ],
     [
       "c40ae734-0300-4c0d-961c-af60152758b8",
       "Inputs"
+    ],
+    [
+      "76d16e98-16ae-43b9-8bbe-682024226a34",
+      "driver0"
+    ],
+    [
+      "24dad09c-e5d3-4cf0-af91-d5388361586e",
+      "driver1"
+    ],
+    [
+      "8cbcfa2a-baf9-4f7f-9220-6b1012373515",
+      "driver2"
+    ],
+    [
+      "e39e4678-fcaf-4288-9cbc-49e12502692f",
+      "driver3"
+    ],
+    [
+      "f3884f12-a9db-40e9-94f2-c513d14e8694",
+      "driver4"
+    ],
+    [
+      "b51e99cd-07ea-4c1e-b8e9-134054be00ed",
+      "driver5"
     ]
   ],
   "text_variables": {},
