@@ -3623,8 +3623,16 @@
 		(uuid "ff35854b-f71e-4a84-ae5a-138bc582db14")
 	)
 	(no_connect
+		(at 107.95 168.91)
+		(uuid "0f2cbd49-c064-4dc0-907a-97e0fae50ad7")
+	)
+	(no_connect
 		(at 107.95 120.65)
 		(uuid "297a4c77-fe6c-4ef2-958c-cd90dd85325e")
+	)
+	(no_connect
+		(at 158.75 95.25)
+		(uuid "3d848537-91fa-4ee7-a0bd-5e8dc65ae9be")
 	)
 	(no_connect
 		(at 107.95 118.11)
@@ -3635,12 +3643,36 @@
 		(uuid "859e6c1f-8017-4240-afa3-a77b73251015")
 	)
 	(no_connect
+		(at 158.75 90.17)
+		(uuid "9684213a-572b-4db5-851e-a677ca867a01")
+	)
+	(no_connect
+		(at 158.75 105.41)
+		(uuid "a7a40877-eeaf-4562-90f5-779270aebccd")
+	)
+	(no_connect
+		(at 158.75 110.49)
+		(uuid "b0e9e804-6a07-421d-af2f-c29c17329c42")
+	)
+	(no_connect
 		(at 107.95 123.19)
 		(uuid "b6078a5b-f8be-4f91-aba2-a39f71f8740c")
 	)
 	(no_connect
+		(at 107.95 173.99)
+		(uuid "babf288b-6087-4979-889a-aeb356f67698")
+	)
+	(no_connect
 		(at 138.43 69.85)
 		(uuid "c01be20a-b280-4dc9-aa04-dc16dbc64908")
+	)
+	(no_connect
+		(at 158.75 100.33)
+		(uuid "c0746286-49ab-4127-b8fe-0530c7312e1e")
+	)
+	(no_connect
+		(at 158.75 115.57)
+		(uuid "c230a68f-39f0-4751-b887-12fe7433f62e")
 	)
 	(no_connect
 		(at 107.95 115.57)
@@ -4909,6 +4941,18 @@
 		)
 		(uuid "d84d7acb-914e-45f5-94dc-67f4b16d70cd")
 	)
+	(hierarchical_label "KNOB_LED_GREEN"
+		(shape output)
+		(at 158.75 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "0901494c-5a96-4224-b121-1c70d68d8209")
+	)
 	(hierarchical_label "CAN_TX"
 		(shape output)
 		(at 158.75 176.53 0)
@@ -4930,6 +4974,18 @@
 			(justify left)
 		)
 		(uuid "148235fa-c680-4fca-b575-effbcec99198")
+	)
+	(hierarchical_label "KNOB_LED_RED"
+		(shape output)
+		(at 158.75 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "1d6a425f-b9af-44f5-b0c2-f63d5563de27")
 	)
 	(hierarchical_label "~{FLOAT_5}"
 		(shape input)
@@ -4974,6 +5030,17 @@
 			(justify left)
 		)
 		(uuid "282b343d-b5f3-4df8-95ba-8ba8e48a7c8d")
+	)
+	(hierarchical_label "~{KNOB_SWITCH}"
+		(shape input)
+		(at 158.75 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d2976d6-2939-4fbf-8737-eab2cd5d1227")
 	)
 	(hierarchical_label "LCD_D3"
 		(shape output)
@@ -5154,6 +5221,18 @@
 		)
 		(uuid "92624523-5b40-4966-923f-a52a4ae6e58b")
 	)
+	(hierarchical_label "~{ENCODER_A}"
+		(shape input)
+		(at 107.95 171.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify right)
+		)
+		(uuid "92985f04-67e6-46f3-bef1-d915704b6e8e")
+	)
 	(hierarchical_label "~{FLOAT_4}"
 		(shape input)
 		(at 158.75 128.27 0)
@@ -5164,6 +5243,18 @@
 			(justify left)
 		)
 		(uuid "950625e0-1ec4-4692-8763-673675680ede")
+	)
+	(hierarchical_label "~{ENCODER_B}"
+		(shape input)
+		(at 107.95 176.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify right)
+		)
+		(uuid "971b2e1b-d13f-4919-9468-a1576104ffde")
 	)
 	(hierarchical_label "LCD_D1"
 		(shape output)
