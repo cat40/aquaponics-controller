@@ -2166,6 +2166,17 @@
 		)
 		(uuid "c2064eb3-5700-498d-81d5-dfa030d726a0")
 	)
+	(text "Duplicate to provide 5V"
+		(exclude_from_sim no)
+		(at 118.364 159.766 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+		)
+		(uuid "c7d4eb88-8192-4826-a64c-648946869f8f")
+	)
 	(text "3.3V regulator for RP2350 IO"
 		(exclude_from_sim no)
 		(at 132.842 151.13 0)

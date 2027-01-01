@@ -771,7 +771,7 @@
         "uuid": "a1545928-1195-40b9-b3c4-78f837012afb"
       }
     ],
-    "used_designators": "#PWR1-126,BT1,C1-59,D1-15,J1-26,JP1-9,L1-4,Q1-9,R1-66,RV1,SW1-9,SW52-53,TP1-2,U1-10,Y1-3",
+    "used_designators": "#PWR1-136,BT1,C1-59,D1-15,J1-26,JP1-9,L1-4,Q1-9,R1-71,RV1-2,SW1-9,SW52-53,TP1-2,U1-13,Y1-3",
     "variants": []
   },
   "sheets": [
@@ -790,10 +790,6 @@
     [
       "17b2062f-2992-4cfb-94ca-932914172dbf",
       "Microcontroller"
-    ],
-    [
-      "341442dd-ad7b-4a26-af79-eebbf5c6c73f",
-      "Microcontroller Config"
     ],
     [
       "a97062a0-82b0-4ea4-b91b-e220701c9e60",
