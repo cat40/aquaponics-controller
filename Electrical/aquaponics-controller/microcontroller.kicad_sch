@@ -3647,32 +3647,12 @@
 		(uuid "9684213a-572b-4db5-851e-a677ca867a01")
 	)
 	(no_connect
-		(at 158.75 105.41)
-		(uuid "a7a40877-eeaf-4562-90f5-779270aebccd")
-	)
-	(no_connect
-		(at 158.75 110.49)
-		(uuid "b0e9e804-6a07-421d-af2f-c29c17329c42")
-	)
-	(no_connect
 		(at 107.95 123.19)
 		(uuid "b6078a5b-f8be-4f91-aba2-a39f71f8740c")
 	)
 	(no_connect
-		(at 107.95 173.99)
-		(uuid "babf288b-6087-4979-889a-aeb356f67698")
-	)
-	(no_connect
 		(at 138.43 69.85)
 		(uuid "c01be20a-b280-4dc9-aa04-dc16dbc64908")
-	)
-	(no_connect
-		(at 158.75 100.33)
-		(uuid "c0746286-49ab-4127-b8fe-0530c7312e1e")
-	)
-	(no_connect
-		(at 158.75 115.57)
-		(uuid "c230a68f-39f0-4751-b887-12fe7433f62e")
 	)
 	(no_connect
 		(at 107.95 115.57)
@@ -4975,6 +4955,17 @@
 		)
 		(uuid "148235fa-c680-4fca-b575-effbcec99198")
 	)
+	(hierarchical_label "EXT_I2C_EN_MODE"
+		(shape output)
+		(at 158.75 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1cfd738b-41f9-483d-8e37-52e361e71cf6")
+	)
 	(hierarchical_label "KNOB_LED_RED"
 		(shape output)
 		(at 158.75 168.91 0)
@@ -5085,6 +5076,17 @@
 			(justify left)
 		)
 		(uuid "311e749d-8d1d-40c2-b22d-953956e6e9a6")
+	)
+	(hierarchical_label "~{DEBUG_LED_A}"
+		(shape output)
+		(at 158.75 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36102f83-72ce-4474-a3a6-9e241adc5792")
 	)
 	(hierarchical_label "SCL"
 		(shape bidirectional)
@@ -5278,6 +5280,17 @@
 		)
 		(uuid "9c7b3dac-8866-4a2e-aca7-219531ccc271")
 	)
+	(hierarchical_label "~{DEBUG_LED_C}"
+		(shape output)
+		(at 158.75 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ea65345-edf7-4540-a853-edf60aebecd9")
+	)
 	(hierarchical_label "~{RELAY_2}"
 		(shape output)
 		(at 158.75 97.79 0)
@@ -5323,6 +5336,17 @@
 		)
 		(uuid "c7c81756-e2e8-47e6-81e5-f7f4c18ca125")
 	)
+	(hierarchical_label "~{DEBUG_LED_B}"
+		(shape output)
+		(at 158.75 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca8cb5cf-c998-46d1-ba50-182cc166d7cf")
+	)
 	(hierarchical_label "LCD_RS"
 		(shape output)
 		(at 158.75 158.75 0)
@@ -5366,6 +5390,17 @@
 			(justify left)
 		)
 		(uuid "e0ba2c31-c63c-4628-bf47-ae07248d056f")
+	)
+	(hierarchical_label "~{DEBUG_BUTTON}"
+		(shape input)
+		(at 107.95 173.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e3c2aaf0-810a-4105-9c78-a12ed99f7b75")
 	)
 	(hierarchical_label "EXT_SCL"
 		(shape bidirectional)

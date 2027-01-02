@@ -309,295 +309,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPST"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPST"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single Pole Single Throw (SPST) switch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch lever"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPST_0_0"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 0.254) (xy 1.524 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPST_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+3.3V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -854,12 +565,6 @@
 		)
 	)
 	(junction
-		(at 33.02 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "937d08dd-06e5-427d-8028-784e1d722ac8")
-	)
-	(junction
 		(at 33.02 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -873,16 +578,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 128.27) (xy 46.99 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0183dc51-ae98-46b9-93e5-baf23da5a7f7")
-	)
-	(wire
-		(pts
 			(xy 177.8 86.36) (xy 182.88 86.36)
 		)
 		(stroke
@@ -893,33 +588,13 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 55.88) (xy 33.02 59.69)
+			(xy 177.8 149.86) (xy 205.74 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2c7fd1e0-cdb3-4718-9cb5-8a5d41093f45")
-	)
-	(wire
-		(pts
-			(xy 34.29 138.43) (xy 46.99 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c97754f-05a2-4296-89a3-e6cd0b9fa196")
-	)
-	(wire
-		(pts
-			(xy 46.99 138.43) (xy 46.99 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32b930ab-e181-4448-8477-62a9b422b889")
+		(uuid "206b3a74-ec02-493a-abef-c96c964165fc")
 	)
 	(wire
 		(pts
@@ -963,26 +638,6 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 138.43) (xy 24.13 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d5765bf-b289-467e-8a08-4a23fdd12f10")
-	)
-	(wire
-		(pts
-			(xy 33.02 67.31) (xy 33.02 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45ebefbc-096d-4d99-972c-512732d89274")
-	)
-	(wire
-		(pts
 			(xy 177.8 88.9) (xy 187.96 88.9)
 		)
 		(stroke
@@ -993,23 +648,13 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 71.12) (xy 58.42 71.12)
+			(xy 200.66 134.62) (xy 214.63 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "536a1e2a-2a50-4767-814b-6b108e950ea3")
-	)
-	(wire
-		(pts
-			(xy 33.02 71.12) (xy 44.45 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53c43492-99a1-47f1-8a70-9abcd1a3696b")
+		(uuid "4abfaa0d-7add-4bbe-82f9-272b52dccbbc")
 	)
 	(wire
 		(pts
@@ -1043,6 +688,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 144.78) (xy 200.66 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c446832-f986-479c-abea-68c55d34467e")
+	)
+	(wire
+		(pts
 			(xy 177.8 129.54) (xy 214.63 129.54)
 		)
 		(stroke
@@ -1050,6 +705,16 @@
 			(type default)
 		)
 		(uuid "893352fb-2b19-4f8d-9886-5b9f239aeaeb")
+	)
+	(wire
+		(pts
+			(xy 200.66 144.78) (xy 200.66 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d82db10-f23d-44e3-82cd-b266e9793491")
 	)
 	(wire
 		(pts
@@ -1080,16 +745,6 @@
 			(type default)
 		)
 		(uuid "a6295749-e189-4b50-bc54-0952a8bfc325")
-	)
-	(wire
-		(pts
-			(xy 58.42 71.12) (xy 58.42 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ace583c3-80f5-4876-abed-501502fb33b4")
 	)
 	(wire
 		(pts
@@ -1133,6 +788,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 147.32) (xy 203.2 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7e6dc87-ae59-4c74-9506-0d0e6e0486b3")
+	)
+	(wire
+		(pts
 			(xy 177.8 127) (xy 214.63 127)
 		)
 		(stroke
@@ -1153,6 +818,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 147.32) (xy 203.2 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce79e234-c5f0-4f7d-8cb1-4e1a714917b5")
+	)
+	(wire
+		(pts
 			(xy 177.8 116.84) (xy 214.63 116.84)
 		)
 		(stroke
@@ -1160,6 +835,16 @@
 			(type default)
 		)
 		(uuid "cfb29745-fb5f-4405-b766-9b7b2090728a")
+	)
+	(wire
+		(pts
+			(xy 205.74 149.86) (xy 205.74 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0340c13-ff6a-403d-9c5f-38e775c89816")
 	)
 	(wire
 		(pts
@@ -1173,6 +858,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 139.7) (xy 214.63 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a25b41-4e37-42e0-879f-ee2356d3357c")
+	)
+	(wire
+		(pts
 			(xy 33.02 105.41) (xy 44.45 105.41)
 		)
 		(stroke
@@ -1183,6 +878,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 137.16) (xy 214.63 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbecb4f7-05f7-476c-9dc8-4614b450a998")
+	)
+	(wire
+		(pts
 			(xy 182.88 74.93) (xy 182.88 73.66)
 		)
 		(stroke
@@ -1190,16 +895,6 @@
 			(type default)
 		)
 		(uuid "e22fe6f8-409e-42c4-ba1c-918f81f0dc32")
-	)
-	(wire
-		(pts
-			(xy 17.78 71.12) (xy 33.02 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e912867f-8e40-4f12-9f65-a804b10472e4")
 	)
 	(wire
 		(pts
@@ -1230,16 +925,6 @@
 			(type default)
 		)
 		(uuid "fcf1ec3c-04ec-4a82-a923-3224e19a5547")
-	)
-	(wire
-		(pts
-			(xy 17.78 142.24) (xy 17.78 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fed0cd31-433a-4a48-aa63-76f6891a0b7a")
 	)
 	(label "~{OVERRIDE_ACTIVE}"
 		(at 262.89 99.06 0)
@@ -1391,6 +1076,16 @@
 		)
 		(uuid "382ca298-120d-417f-a33d-7ab4cb34ffd3")
 	)
+	(label "EXT_I2C_EN_MODE"
+		(at 224.79 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3902a8d5-b6d8-489f-8343-f25158dc30b5")
+	)
 	(label "FLOAT_0"
 		(at 257.81 22.86 0)
 		(effects
@@ -1511,6 +1206,16 @@
 		)
 		(uuid "58376ecf-fa8a-4e88-9df6-898a7b0cee1b")
 	)
+	(label "~{BUTTON_DEBUG}"
+		(at 109.22 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5dcabf97-0ca4-4c57-8b66-5dcce37b8c7b")
+	)
 	(label "~{RELAY_2}"
 		(at 177.8 121.92 0)
 		(effects
@@ -1620,6 +1325,16 @@
 			(justify left bottom)
 		)
 		(uuid "8e017dcf-d4ad-485b-a121-16cd04bc0217")
+	)
+	(label "EXT_I2C_EN_MODE"
+		(at 177.8 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90354a0b-3d12-416d-9462-c7c50002df84")
 	)
 	(label "FLOAT_3"
 		(at 109.22 93.98 180)
@@ -1741,16 +1456,6 @@
 		)
 		(uuid "d55dfcb8-66a8-4f11-bcb4-d535222f4a83")
 	)
-	(label "~{OVERRIDE}"
-		(at 45.72 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d5d18624-2cf1-42d6-bf56-b95f062996d6")
-	)
 	(label "FLOAT_8"
 		(at 109.22 106.68 180)
 		(effects
@@ -1790,16 +1495,6 @@
 			(justify left bottom)
 		)
 		(uuid "e0e07a7b-8aa6-4691-8511-711b5edfb82d")
-	)
-	(label "~{BUTTON_USER}"
-		(at 17.78 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e573dd70-e4bc-4e64-bfab-49e9250e7d70")
 	)
 	(label "FLOAT_2"
 		(at 257.81 27.94 0)
@@ -2011,218 +1706,6 @@
 			(project "aquaponics-controller"
 				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
 					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 17.78 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "46ae9fe6-10e7-46a3-88b6-b718937a61ee")
-		(property "Reference" "#PWR024"
-			(at 17.78 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 17.78 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 17.78 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 17.78 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 17.78 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d38d313-75ff-44ef-bd76-923488c7bcc9")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 46.99 132.08 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a0f96ce-ec15-465c-9f01-867d09d39232")
-		(property "Reference" "R15"
-			(at 44.958 132.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 46.99 132.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 48.768 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 46.99 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25804"
-			(at 46.99 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 46.99 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 46.99 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 46.99 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 46.99 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b71a4790-9736-4cb5-a5a1-5b0f8a3a6cd1")
-		)
-		(pin "1"
-			(uuid "f0c802b1-f9ff-4c3b-9f86-97e0b71f14df")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -2677,509 +2160,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 33.02 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa8904f5-a6d9-4903-a8e0-4747ca3b5363")
-		(property "Reference" "R37"
-			(at 35.306 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 33.02 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 31.242 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 33.02 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C23186"
-			(at 33.02 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK #" ""
-			(at 33.02 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 33.02 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 33.02 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 33.02 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 33.02 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5ba11c54-c3f5-46b0-a8e4-0bbcad6a427d")
-		)
-		(pin "1"
-			(uuid "c6fdf92d-5de7-4009-831b-0187b75e57f2")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPST")
-		(at 29.21 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ad48715e-5cec-426f-9fcf-f384e3250a4f")
-		(property "Reference" "SW1"
-			(at 29.21 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OVERRIDE"
-			(at 29.21 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 29.21 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 29.21 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 29.21 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 29.21 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 29.21 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 29.21 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33b09ae8-e8b9-491b-81c0-a98dd42ef710")
-		)
-		(pin "2"
-			(uuid "0d1ed739-739a-473b-ab03-8482d1e9e3f2")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 46.99 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "af87cdc4-51bf-4e85-9c6c-c9e92c2b696e")
-		(property "Reference" "#PWR025"
-			(at 46.99 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 46.99 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 46.99 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "477e48c7-8b31-490e-83a9-5cd106558373")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 33.02 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf5c6d56-edef-45ce-bbd4-2e3df8ef168b")
-		(property "Reference" "#PWR0109"
-			(at 33.02 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 33.02 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 33.02 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e0c20d7f-3b53-4fc6-9061-b0c3905a219b")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 58.42 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dd2d0ef5-3db1-428e-9411-b25eabeff897")
-		(property "Reference" "#PWR0110"
-			(at 58.42 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "641a092b-2c35-4812-943c-826182db2495")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "#PWR0110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 187.96 80.01 180)
 		(unit 1)
 		(body_style 1)
@@ -3313,163 +2293,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 49.53 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efc39932-ad12-4ee2-b663-d668a4777711")
-		(property "Reference" "SW53"
-			(at 49.53 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BTN_USER"
-			(at 49.53 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 49.53 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Cost" ""
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" ""
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK #" ""
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "819a4430-2d66-4199-8fa8-424e4f922938")
-		)
-		(pin "2"
-			(uuid "165ced3e-958b-4d2d-bb2f-1f69a092395a")
-		)
-		(instances
-			(project "aquaponics-controller"
-				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
-					(reference "SW53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 182.88 73.66 0)
 		(unit 1)
@@ -3549,7 +2372,7 @@
 	)
 	(sheet
 		(at 109.22 82.55)
-		(size 68.58 67.31)
+		(size 68.58 77.47)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3575,7 +2398,7 @@
 			)
 		)
 		(property "Sheetfile" "microcontroller.kicad_sch"
-			(at 109.22 150.4446 0)
+			(at 109.22 160.6046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3985,6 +2808,56 @@
 				(justify right)
 			)
 		)
+		(pin "~{DEBUG_BUTTON}" input
+			(at 109.22 149.86 180)
+			(uuid "289001dd-0919-4ff5-8865-a4b057418c1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{DEBUG_LED_A}" output
+			(at 177.8 144.78 0)
+			(uuid "b39af541-6612-4e6e-aaae-ab09a675c5ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{DEBUG_LED_B}" output
+			(at 177.8 147.32 0)
+			(uuid "25a43384-c809-4ce2-a11f-2185e7c6e594")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{DEBUG_LED_C}" output
+			(at 177.8 149.86 0)
+			(uuid "2df753a6-99e2-4d67-b8f9-9803707025e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EXT_I2C_EN_MODE" output
+			(at 177.8 153.67 0)
+			(uuid "82908877-7f7d-4ea1-9718-6d8305ee41f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "aquaponics-controller"
 				(path "/a1545928-1195-40b9-b3c4-78f837012afb"
@@ -3995,7 +2868,7 @@
 	)
 	(sheet
 		(at 214.63 96.52)
-		(size 48.26 41.91)
+		(size 48.26 45.72)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4021,7 +2894,7 @@
 			)
 		)
 		(property "Sheetfile" "outputs.kicad_sch"
-			(at 214.63 139.0146 0)
+			(at 214.63 142.8246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4159,6 +3032,36 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "~{LED_A}" input
+			(at 214.63 134.62 180)
+			(uuid "45bc4e9b-3aa2-4dbb-8f69-19a1f3dbd5c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{LED_B}" input
+			(at 214.63 137.16 180)
+			(uuid "14aa60e6-3d4c-4118-bb81-d9e6b4ab5b71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{LED_C}" input
+			(at 214.63 139.7 180)
+			(uuid "cf97d35a-e1f5-49d2-bf6f-99d311724aa0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -4455,6 +3358,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "EXT_I2C_EN_MODE" input
+			(at 224.79 39.37 180)
+			(uuid "59866c42-fd47-4fb5-9c36-7502a93ae7aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

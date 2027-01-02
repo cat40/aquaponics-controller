@@ -7,3 +7,4 @@
 - [X] Canbus
 - [ ] Differential i2c
 - [x] Analog inputs
+- [ ] Debug LEDs
